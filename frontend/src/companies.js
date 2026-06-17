@@ -1,0 +1,18 @@
+export const COMPANIES = [
+  { id: 1,  name: 'Enclave',                                slug: 'enclave' },
+  { id: 2,  name: 'S-amarko Ventures and Consultancy',      slug: 's-amarko' },
+  { id: 3,  name: 'First Bank',                             slug: 'first-bank' },
+  { id: 4,  name: 'Primmier Poultry',                       slug: 'primmier-poultry' },
+  { id: 5,  name: 'GNPC',                                   slug: 'gnpc' },
+  { id: 6,  name: 'NEIP',                                   slug: 'neip' },
+  { id: 7,  name: 'Lancaster',                              slug: 'lancaster' },
+  { id: 8,  name: 'Vesta Oil',                              slug: 'vesta-oil' },
+  { id: 9,  name: "Ik's Cafe",                              slug: 'iks-cafe' },
+  { id: 10, name: 'Lizbeth Grace Enterprise',               slug: 'lizbeth-grace' },
+  { id: 11, name: 'M.B.A Associates Chartered Accountants', slug: 'mba-associates' },
+  { id: 12, name: 'Ramoth Services Ltd',                    slug: 'ramoth-services' },
+  { id: 13, name: 'Ghana Enterprise Agency',                slug: 'ghana-enterprise' },
+  { id: 14, name: 'TWI',                                    slug: 'twi' },
+  { id: 15, name: 'Diaswood',                               slug: 'diaswood' },
+  { id: 16, name: 'Suadam Ventures Limited',                slug: 'suadam-ventures' },
+]
